@@ -55,14 +55,22 @@ I also build tools for Persian-speaking researchers and writers, because languag
 
 <div align="center">
 
-<a href="https://github.com/Ho3seinTork/Doctor_Agent"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Doctor_Agent&theme=tokyonight&hide_border=true" alt="Doctor Agent" /></a>
-<a href="https://github.com/Ho3seinTork/SLMs-Studio---Fine-Tune-Forge"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=SLMs-Studio---Fine-Tune-Forge&theme=tokyonight&hide_border=true" alt="SLM Forge" /></a>
+<a href="https://github.com/Ho3seinTork/Doctor_Agent"><img src="https://img.shields.io/badge/🩺%20Doctor%20Agent-Medical%20AI-0ea5e9?style=for-the-badge" alt="Doctor Agent" /></a>
+<a href="https://github.com/Ho3seinTork/SLMs-Studio---Fine-Tune-Forge"><img src="https://img.shields.io/badge/🔥%20SLM%20Forge-Fine--tuning%20Studio-f97316?style=for-the-badge" alt="SLM Forge" /></a>
+<a href="https://github.com/Ho3seinTork/Dataset-Generator-Doctor-Agent"><img src="https://img.shields.io/badge/🧬%20Clinical%20Dataset-Two--Agent%20Workflow-22c55e?style=for-the-badge" alt="Doctor Agent Dataset Generator" /></a>
 
-<a href="https://github.com/Ho3seinTork/Dataset-Generator-Doctor-Agent"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Dataset-Generator-Doctor-Agent&theme=tokyonight&hide_border=true" alt="Doctor Agent Dataset Generator" /></a>
-<a href="https://github.com/Ho3seinTork/Persian-Text-to-PDF-Converter"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Persian-Text-to-PDF-Converter&theme=tokyonight&hide_border=true" alt="Persian Text to PDF Converter" /></a>
+<br />
 
-<a href="https://github.com/Ho3seinTork/Subtitle-Translator-with-LLMs"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Subtitle-Translator-with-LLMs&theme=tokyonight&hide_border=true" alt="Subtitle Translator with LLMs" /></a>
-<a href="https://github.com/Ho3seinTork/Dataset_Generator"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Dataset_Generator&theme=tokyonight&hide_border=true" alt="Dataset Generator" /></a>
+<a href="https://github.com/Ho3seinTork/Persian-Text-to-PDF-Converter"><img src="https://img.shields.io/badge/📄%20Persian%20Text--to--PDF-AI%20Document%20Editor-8b5cf6?style=for-the-badge" alt="Persian Text to PDF Converter" /></a>
+<a href="https://github.com/Ho3seinTork/Subtitle-Translator-with-LLMs"><img src="https://img.shields.io/badge/🎬%20Subtitle%20Translator-LLM%20Powered-ec4899?style=for-the-badge" alt="Subtitle Translator with LLMs" /></a>
+<a href="https://github.com/Ho3seinTork/Dataset_Generator"><img src="https://img.shields.io/badge/🗂️%20Dataset%20Generator-DeepSeek%20%2B%20Search-334155?style=for-the-badge" alt="Dataset Generator" /></a>
+
+<br /><br />
+
+<img src="https://img.shields.io/github/stars/Ho3seinTork/Doctor_Agent?style=flat-square&label=Doctor%20Agent%20stars&color=0ea5e9" alt="Doctor Agent stars" />
+<img src="https://img.shields.io/github/stars/Ho3seinTork/SLMs-Studio---Fine-Tune-Forge?style=flat-square&label=SLM%20Forge%20stars&color=f97316" alt="SLM Forge stars" />
+<img src="https://img.shields.io/github/stars/Ho3seinTork/Persian-Text-to-PDF-Converter?style=flat-square&label=Persian%20PDF%20stars&color=8b5cf6" alt="Persian Text to PDF stars" />
+<img src="https://img.shields.io/github/stars/Ho3seinTork/Subtitle-Translator-with-LLMs?style=flat-square&label=Subtitle%20Translator%20stars&color=ec4899" alt="Subtitle Translator stars" />
 
 </div>
 
