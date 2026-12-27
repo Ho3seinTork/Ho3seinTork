@@ -55,14 +55,14 @@ I also build tools for Persian-speaking researchers and writers, because languag
 
 <div align="center">
 
-<a href="https://github.com/Ho3seinTork/Doctor_Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ho3seinTork&repo=Doctor_Agent&theme=tokyonight&hide_border=true" alt="Doctor Agent" /></a>
-<a href="https://github.com/Ho3seinTork/SLMs-Studio---Fine-Tune-Forge"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ho3seinTork&repo=SLMs-Studio---Fine-Tune-Forge&theme=tokyonight&hide_border=true" alt="SLM Forge" /></a>
+<a href="https://github.com/Ho3seinTork/Doctor_Agent"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Doctor_Agent&theme=tokyonight&hide_border=true" alt="Doctor Agent" /></a>
+<a href="https://github.com/Ho3seinTork/SLMs-Studio---Fine-Tune-Forge"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=SLMs-Studio---Fine-Tune-Forge&theme=tokyonight&hide_border=true" alt="SLM Forge" /></a>
 
-<a href="https://github.com/Ho3seinTork/Dataset-Generator-Doctor-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ho3seinTork&repo=Dataset-Generator-Doctor-Agent&theme=tokyonight&hide_border=true" alt="Doctor Agent Dataset Generator" /></a>
-<a href="https://github.com/Ho3seinTork/Persian-Text-to-PDF-Converter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ho3seinTork&repo=Persian-Text-to-PDF-Converter&theme=tokyonight&hide_border=true" alt="Persian Text to PDF Converter" /></a>
+<a href="https://github.com/Ho3seinTork/Dataset-Generator-Doctor-Agent"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Dataset-Generator-Doctor-Agent&theme=tokyonight&hide_border=true" alt="Doctor Agent Dataset Generator" /></a>
+<a href="https://github.com/Ho3seinTork/Persian-Text-to-PDF-Converter"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Persian-Text-to-PDF-Converter&theme=tokyonight&hide_border=true" alt="Persian Text to PDF Converter" /></a>
 
-<a href="https://github.com/Ho3seinTork/Subtitle-Translator-with-LLMs"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ho3seinTork&repo=Subtitle-Translator-with-LLMs&theme=tokyonight&hide_border=true" alt="Subtitle Translator with LLMs" /></a>
-<a href="https://github.com/Ho3seinTork/Dataset_Generator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Ho3seinTork&repo=Dataset_Generator&theme=tokyonight&hide_border=true" alt="Dataset Generator" /></a>
+<a href="https://github.com/Ho3seinTork/Subtitle-Translator-with-LLMs"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Subtitle-Translator-with-LLMs&theme=tokyonight&hide_border=true" alt="Subtitle Translator with LLMs" /></a>
+<a href="https://github.com/Ho3seinTork/Dataset_Generator"><img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Ho3seinTork&repo=Dataset_Generator&theme=tokyonight&hide_border=true" alt="Dataset Generator" /></a>
 
 </div>
 
@@ -131,8 +131,9 @@ I also build tools for Persian-speaking researchers and writers, because languag
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Ho3seinTork&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Hossein's GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ho3seinTork&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Ho3seinTork&theme=tokyonight" alt="Hossein's GitHub profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ho3seinTork&theme=tokyonight" alt="Repositories per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ho3seinTork&theme=tokyonight" alt="Most committed language" />
 
 <br />
 
